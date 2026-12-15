@@ -1,0 +1,5 @@
+# Local/private files - never commit
+.DS_Store
+*.zip
+PRIVATE-*
+database/go-live.sql
